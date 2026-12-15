@@ -1,0 +1,23 @@
+{
+  "name": "Рулетка РНГ Р20Н2ГА ГОСТ 7502",
+  "sku": "193187",
+  "category": "Рулетки РНГ",
+  "properties": {
+    "Тип рулетки": "С грузом",
+    "Длина рулетки, м": "20",
+    "Класс точности рулетки": "2",
+    "Материал лота": "Нержавеющая сталь",
+    "Вес лота, кг": "2",
+    "Комплектация": "Рулетка РНГ, с деревянной ручкой, Заземление, Лот 2 кг, Паспорт, Свидетельство о государственной поверке, Упаковка"
+  },
+  "source_store": "https://opika-rus.ru/ruletka-gost-7502/rng-r20n2ga/",
+  "source_manufacturer": "https://opika.by/production/ruletki",
+  "image_source": "https://opika-rus.ru/upload/iblock/930/w3q5cgrhp0voy5hiqg79vc4z1cb7zxr3/363f71d0-7ea1-11ec-812f-70106fb006e7_64fe1718-7eb0-11ec-812f-70106fb006e7.resize1.jpg",
+  "price_snapshot": {
+    "amount_rub": 15521,
+    "valid_from": "2026-12-15",
+    "valid_until": "2027-06-15"
+  },
+  "availability_snapshot": "https://schema.org/PreOrder",
+  "retrieved_on": "2026-12-15"
+}

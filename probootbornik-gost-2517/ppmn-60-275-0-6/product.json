@@ -1,0 +1,23 @@
+{
+  "name": "Пробоотборник ППМН 60-275-0,6 |  ГОСТ 2517-2012 |",
+  "sku": "193232",
+  "category": "Пробоотборники",
+  "properties": {
+    "Тип пробоотборника": "С откидной крышкой",
+    "Диаметр, мм": "60",
+    "Высота, мм": "275",
+    "Объем, л": "0,6",
+    "Материал": "Нержавеющая сталь",
+    "Комплектация": "Пробоотборник, Заземление, Трос 5 метров *(можно увеличить), Паспорт, Упаковка"
+  },
+  "source_store": "https://opika-rus.ru/probootbornik-gost-2517/ppmn-60-275-0-6/",
+  "source_manufacturer": "https://opika.by/production/probootborniki",
+  "image_source": "https://opika-rus.ru/upload/iblock/b78/wl1udh8v7xt2rplwag7iu8t43jxfkry9/f8453a11-7f67-11ec-812f-70106fb006e7_72dbe2f4-8006-11ec-812f-70106fb006e7.resize1.jpg",
+  "price_snapshot": {
+    "amount_rub": 9001,
+    "valid_from": "2026-12-15",
+    "valid_until": "2027-06-15"
+  },
+  "availability_snapshot": "https://schema.org/PreOrder",
+  "retrieved_on": "2026-12-15"
+}

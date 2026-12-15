@@ -1,0 +1,23 @@
+{
+  "name": "Рулетка РНГ Р20Н СТБ ИСО 4512",
+  "sku": "193201",
+  "category": "Рулетки РНГ",
+  "properties": {
+    "Тип рулетки": "С грузом",
+    "Длина рулетки, м": "20",
+    "Класс точности рулетки": "ИСО",
+    "Материал лота": "Латунь",
+    "Вес лота, кг": "0,86",
+    "Комплектация": "Рулетка РНГ, с деревянной ручкой, Заземление, Лот 860 грамм, Паспорт, Свидетельство о государственной поверке, Упаковка"
+  },
+  "source_store": "https://opika-rus.ru/ruletka-gost-7502/iso-4512-rng-r20n-stb/",
+  "source_manufacturer": "https://opika.by/production/ruletki",
+  "image_source": "https://opika-rus.ru/upload/iblock/735/cckmuygyxbvlwjqmdiaqhrfcwgvpooen/03a4d562-7ea3-11ec-812f-70106fb006e7_f28c05d5-a7ff-11f0-b20e-70106fb006e7.resize1.jpg",
+  "price_snapshot": {
+    "amount_rub": 13348,
+    "valid_from": "2026-12-15",
+    "valid_until": "2027-06-15"
+  },
+  "availability_snapshot": "https://schema.org/PreOrder",
+  "retrieved_on": "2026-12-15"
+}

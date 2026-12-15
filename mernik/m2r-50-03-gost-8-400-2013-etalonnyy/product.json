@@ -1,0 +1,22 @@
+{
+  "name": "Мерник М2р-50-03 | Гост 8.400-2013 | эталонный  | 2 разряда",
+  "sku": "193350",
+  "category": "Мерники",
+  "properties": {
+    "Материал мерника": "Нержавеющая сталь",
+    "Объем мерника, дм³": "50",
+    "Наличие пеногасителя": "Да",
+    "Слив мерника": "Нижний",
+    "Комплектация": "Мерник, Паспорт, Свидетельство о государственной поверке, Упаковка"
+  },
+  "source_store": "https://opika-rus.ru/mernik/m2r-50-03-gost-8-400-2013-etalonnyy/",
+  "source_manufacturer": "https://opika.by/production/merniki",
+  "image_source": "https://opika-rus.ru/upload/iblock/466/nwzyh5rw6npg1axiwx2ltq9yhmxtpmr6/%D0%9C%D0%B5%D1%80%D0%BD%D0%B8%D0%BA%20%D0%9C2%D1%80-50-03.jpg",
+  "price_snapshot": {
+    "amount_rub": 90323,
+    "valid_from": "2026-12-15",
+    "valid_until": "2027-06-15"
+  },
+  "availability_snapshot": "https://schema.org/PreOrder",
+  "retrieved_on": "2026-12-15"
+}

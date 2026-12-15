@@ -1,0 +1,21 @@
+{
+  "name": "Циркометр Ц1500 точное измерение диаметра Ø20-1500 мм",
+  "sku": "193158",
+  "category": "Циркометры",
+  "properties": {
+    "Шкала": "диаметр",
+    "Измеряемый диаметр, мм": "20 - 1 500",
+    "Подходит для длин окружности, мм": "60 - 4 720",
+    "Комплектация": "Циркометр, Водонепроницаемый чехол, Паспорт, Упаковка"
+  },
+  "source_store": "https://opika-rus.ru/tsirkometr/ts1500-diametr/",
+  "source_manufacturer": "https://opika.by/production/tsirkometry",
+  "image_source": "https://opika-rus.ru/upload/iblock/2a3/3u0gcgyogwr1fstkx21o9ao8qnrswiue/90e25b47-7dce-11ec-812f-70106fb006e7_6e1096aa-278c-11ee-8140-70106fb006e7.resize1.jpg",
+  "price_snapshot": {
+    "amount_rub": 23090,
+    "valid_from": "2026-12-15",
+    "valid_until": "2027-06-15"
+  },
+  "availability_snapshot": "https://schema.org/InStock",
+  "retrieved_on": "2026-12-15"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Пробоотборник ПА 50-690-1,0 |  ГОСТ 2517-2012 |",
+  "sku": "193260",
+  "category": "Пробоотборники",
+  "properties": {
+    "Тип пробоотборника": "Для ареометров",
+    "Диаметр, мм": "50",
+    "Высота, мм": "690",
+    "Объем, л": "1,0",
+    "Материал": "Алюминий",
+    "Комплектация": "Пробоотборник, Заземление, Трос 5 метров *(можно увеличить), Паспорт, Упаковка"
+  },
+  "source_store": "https://opika-rus.ru/probootbornik-gost-2517/pa-50-690-1-0/",
+  "source_manufacturer": "https://opika.by/production/probootborniki",
+  "image_source": "https://opika-rus.ru/upload/iblock/1bf/x7cptiu7oqa4g4z1knteaubv95nl43f2/e73bd54f-7f74-11ec-812f-70106fb006e7_2b433dbc-8004-11ec-812f-70106fb006e7.resize1.jpg",
+  "price_snapshot": {
+    "amount_rub": 8552,
+    "valid_from": "2026-12-15",
+    "valid_until": "2027-06-15"
+  },
+  "availability_snapshot": "https://schema.org/InStock",
+  "retrieved_on": "2026-12-15"
+}

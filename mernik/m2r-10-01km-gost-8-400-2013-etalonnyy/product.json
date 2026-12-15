@@ -1,0 +1,22 @@
+{
+  "name": "Мерник М2р-10-01КМ | Гост 8.400-2013 | эталонный | 2 разряда",
+  "sku": "193333",
+  "category": "Мерники",
+  "properties": {
+    "Материал мерника": "Углеродистая сталь",
+    "Объем мерника, дм³": "10",
+    "Наличие пеногасителя": "Нет",
+    "Слив мерника": "Верхний",
+    "Комплектация": "Мерник, Паспорт, Свидетельство о государственной поверке, Упаковка"
+  },
+  "source_store": "https://opika-rus.ru/mernik/m2r-10-01km-gost-8-400-2013-etalonnyy/",
+  "source_manufacturer": "https://opika.by/production/merniki",
+  "image_source": "https://opika-rus.ru/upload/iblock/198/i1unv3llyan4g8cqfd8xjlgnk1qalk2r/%D0%9C%D0%B5%D1%80%D0%BD%D0%B8%D0%BA%20%D0%9C2%D1%80-10-01%D0%9A%D0%9C.jpg",
+  "price_snapshot": {
+    "amount_rub": 16065,
+    "valid_from": "2026-12-15",
+    "valid_until": "2027-06-15"
+  },
+  "availability_snapshot": "https://schema.org/InStock",
+  "retrieved_on": "2026-12-15"
+}

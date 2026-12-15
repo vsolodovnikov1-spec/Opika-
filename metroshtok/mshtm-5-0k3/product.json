@@ -1,0 +1,22 @@
+{
+  "name": "Метрошток МШТм 5,0К3",
+  "sku": "193306",
+  "category": "Метроштоки",
+  "properties": {
+    "Длина метроштока, м": "5,0",
+    "Материал метроштока": "Алюминий анодированный, светлый",
+    "Сечение": "Полукруглое",
+    "Количество составных частей": "3",
+    "Комплектация": "Метрошток, Комплект крепежа для сборки метроштока, Водонепроницаемый чехол, Паспорт, Свидетельство о государственной поверке, Упаковка"
+  },
+  "source_store": "https://opika-rus.ru/metroshtok/mshtm-5-0k3/",
+  "source_manufacturer": "https://opika.by/production/metroshtoki",
+  "image_source": "https://opika-rus.ru/upload/iblock/a67/a2aj2gyuves2nx1b0specue5u7bk929v/%D0%9C%D0%B5%D1%82%D1%80%D0%BE%D1%88%D1%82%D0%BE%D0%BA%20%D0%9C%D0%A8%D0%A2%D0%BC%205%2C0%D0%9A3.jpg",
+  "price_snapshot": {
+    "amount_rub": 11699,
+    "valid_from": "2026-12-15",
+    "valid_until": "2027-06-15"
+  },
+  "availability_snapshot": "https://schema.org/PreOrder",
+  "retrieved_on": "2026-12-15"
+}

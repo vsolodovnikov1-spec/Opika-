@@ -1,0 +1,19 @@
+{
+  "name": "Лента измерительная 20 метров | 3-го разряда",
+  "sku": "193327",
+  "category": "Измерительные ленты",
+  "properties": {
+    "Длина образцовой ленты, м": "20",
+    "Комплектация": "Лента измерительная, Водонепроницаемый чехол, Паспорт, Упаковка"
+  },
+  "source_store": "https://opika-rus.ru/obraztsovaya-lenta/lenta-obraztsovaya-izmeritelnaya-3-razryada-20-metrov/",
+  "source_manufacturer": "https://opika.by/production/izmeritelnyye-lenty",
+  "image_source": "https://opika-rus.ru/upload/iblock/d9c/ped0syhmyfr6df1qhb234kndgu2jqpzu/8b6d63f0-7db5-11ec-812f-70106fb006e7_750854f8-2f6e-11ee-8140-70106fb006e7.resize1.jpg",
+  "price_snapshot": {
+    "amount_rub": 91284,
+    "valid_from": "2026-12-15",
+    "valid_until": "2027-06-15"
+  },
+  "availability_snapshot": "https://schema.org/PreOrder",
+  "retrieved_on": "2026-12-15"
+}

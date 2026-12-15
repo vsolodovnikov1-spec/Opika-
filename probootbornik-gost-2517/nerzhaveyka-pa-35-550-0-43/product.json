@@ -1,0 +1,23 @@
+{
+  "name": "Пробоотборник нержавейка ПА 35-550-0,43 |  ГОСТ 2517-2012 |",
+  "sku": "193266",
+  "category": "Пробоотборники",
+  "properties": {
+    "Тип пробоотборника": "Для ареометров",
+    "Диаметр, мм": "35",
+    "Высота, мм": "550",
+    "Объем, л": "0,43",
+    "Материал": "Нержавеющая сталь",
+    "Комплектация": "Пробоотборник, Заземление, Трос 5 метров *(можно увеличить), Паспорт, Упаковка"
+  },
+  "source_store": "https://opika-rus.ru/probootbornik-gost-2517/nerzhaveyka-pa-35-550-0-43/",
+  "source_manufacturer": "https://opika.by/production/probootborniki",
+  "image_source": "https://opika-rus.ru/upload/iblock/907/wx0q6fm4t9pyqzj02t0r2ei048a61rdp/nerzhaveyka-pa-35-550-0-43.jpg",
+  "price_snapshot": {
+    "amount_rub": 7802,
+    "valid_from": "2026-12-15",
+    "valid_until": "2027-06-15"
+  },
+  "availability_snapshot": "https://schema.org/PreOrder",
+  "retrieved_on": "2026-12-15"
+}

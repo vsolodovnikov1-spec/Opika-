@@ -1,0 +1,22 @@
+{
+  "name": "Метрошток МШТм 4,0К2Н AISI 304",
+  "sku": "193301",
+  "category": "Метроштоки",
+  "properties": {
+    "Длина метроштока, м": "4,0",
+    "Материал метроштока": "Нержавеющая сталь AISI 304",
+    "Сечение": "Полукруглое",
+    "Количество составных частей": "2",
+    "Комплектация": "Метрошток, Комплект крепежа для сборки метроштока, Водонепроницаемый чехол, Паспорт, Свидетельство о государственной поверке, Упаковка"
+  },
+  "source_store": "https://opika-rus.ru/metroshtok/mshtm-4-0k2n-aisi-304/",
+  "source_manufacturer": "https://opika.by/production/metroshtoki",
+  "image_source": "https://opika-rus.ru/upload/iblock/c64/5y4iaqz05a9ym5an5drbkrgzxccwdz8c/%D0%9C%D0%B5%D1%82%D1%80%D0%BE%D1%88%D1%82%D0%BE%D0%BA%20%D0%9C%D0%A8%D0%A2%D0%BC%204%2C0%D0%9A2%D0%9D%20AISI%20304%20%D0%BD%D0%B5%D1%80%D0%B6%D0%B0%D0%B2%D0%B5%D0%B8%CC%86%D0%BA%D0%B0.jpg",
+  "price_snapshot": {
+    "amount_rub": 23689,
+    "valid_from": "2026-12-15",
+    "valid_until": "2027-06-15"
+  },
+  "availability_snapshot": "https://schema.org/PreOrder",
+  "retrieved_on": "2026-12-15"
+}

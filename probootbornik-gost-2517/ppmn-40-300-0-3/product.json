@@ -1,0 +1,23 @@
+{
+  "name": "Пробоотборник ППМН 40-300-0,3 |  ГОСТ 2517-2012 |",
+  "sku": "193249",
+  "category": "Пробоотборники",
+  "properties": {
+    "Тип пробоотборника": "С откидной крышкой",
+    "Диаметр, мм": "40",
+    "Высота, мм": "300",
+    "Объем, л": "0,3",
+    "Материал": "Нержавеющая сталь",
+    "Комплектация": "Пробоотборник, Заземление, Трос 5 метров *(можно увеличить), Паспорт, Упаковка"
+  },
+  "source_store": "https://opika-rus.ru/probootbornik-gost-2517/ppmn-40-300-0-3/",
+  "source_manufacturer": "https://opika.by/production/probootborniki",
+  "image_source": "https://opika-rus.ru/upload/iblock/c38/kvcc7c2q499zcc4gzfxmc2pw30nyv9la/%D0%9F%D1%80%D0%BE%D0%B1%D0%BE%D0%BE%D1%82%D0%B1%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%20%D0%9F%D0%9F%D0%9C%D0%9D%2040-300-0%2C3.jpg",
+  "price_snapshot": {
+    "amount_rub": 7652,
+    "valid_from": "2026-12-15",
+    "valid_until": "2027-06-15"
+  },
+  "availability_snapshot": "https://schema.org/PreOrder",
+  "retrieved_on": "2026-12-15"
+}

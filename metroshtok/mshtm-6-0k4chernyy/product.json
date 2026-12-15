@@ -1,0 +1,22 @@
+{
+  "name": "Метрошток черный МШТм 6,0К4Ч",
+  "sku": "193312",
+  "category": "Метроштоки",
+  "properties": {
+    "Длина метроштока, м": "6,0",
+    "Материал метроштока": "Алюминий анодированный, чернёный",
+    "Сечение": "Полукруглое",
+    "Количество составных частей": "4",
+    "Комплектация": "Метрошток, Комплект крепежа для сборки метроштока, Водонепроницаемый чехол, Паспорт, Свидетельство о государственной поверке, Упаковка"
+  },
+  "source_store": "https://opika-rus.ru/metroshtok/mshtm-6-0k4chernyy/",
+  "source_manufacturer": "https://opika.by/production/metroshtoki",
+  "image_source": "https://opika-rus.ru/upload/iblock/149/d0gep974y1we007bqectknnuzw2bjdq5/e1814c0b-7ce3-11ec-812f-70106fb006e7_ffdc3111-7d1d-11ec-812f-70106fb006e7.resize1.jpg",
+  "price_snapshot": {
+    "amount_rub": 16649,
+    "valid_from": "2026-12-15",
+    "valid_until": "2027-06-15"
+  },
+  "availability_snapshot": "https://schema.org/PreOrder",
+  "retrieved_on": "2026-12-15"
+}

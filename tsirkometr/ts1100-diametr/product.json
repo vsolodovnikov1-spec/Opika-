@@ -1,0 +1,21 @@
+{
+  "name": "Циркометр Ц1100 точное измерение диаметра Ø20-1100 мм",
+  "sku": "193157",
+  "category": "Циркометры",
+  "properties": {
+    "Шкала": "диаметр",
+    "Измеряемый диаметр, мм": "20 - 1 100",
+    "Подходит для длин окружности, мм": "60 - 3 460",
+    "Комплектация": "Циркометр, Водонепроницаемый чехол, Паспорт, Упаковка"
+  },
+  "source_store": "https://opika-rus.ru/tsirkometr/ts1100-diametr/",
+  "source_manufacturer": "https://opika.by/production/tsirkometry",
+  "image_source": "https://opika-rus.ru/upload/iblock/9a6/v9wgwetw30zthplk3yhu5py6gkuspbzz/7d453f56-7dce-11ec-812f-70106fb006e7_f32b581a-27b7-11ee-8140-70106fb006e7.resize1.jpg",
+  "price_snapshot": {
+    "amount_rub": 19643,
+    "valid_from": "2026-12-15",
+    "valid_until": "2027-06-15"
+  },
+  "availability_snapshot": "https://schema.org/InStock",
+  "retrieved_on": "2026-12-15"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Рулетка РНГ Р15Н2К ГОСТ 7502",
+  "sku": "193207",
+  "category": "Рулетки РНГ",
+  "properties": {
+    "Тип рулетки": "С кольцом",
+    "Длина рулетки, м": "15",
+    "Класс точности рулетки": "2",
+    "Комплектация": "Рулетка РНГ, с деревянной ручкой, Паспорт, Свидетельство о государственной поверке, Упаковка"
+  },
+  "source_store": "https://opika-rus.ru/ruletka-gost-7502/rng-r15n2k/",
+  "source_manufacturer": "https://opika.by/production/ruletki",
+  "image_source": "https://opika-rus.ru/upload/iblock/0e9/gllu4npftey5l3z4axjrvjfalp15ljir/db6043da-7ea3-11ec-812f-70106fb006e7_abe6a6cb-7eaf-11ec-812f-70106fb006e7.resize1.jpg",
+  "price_snapshot": {
+    "amount_rub": 10650,
+    "valid_from": "2026-12-15",
+    "valid_until": "2027-06-15"
+  },
+  "availability_snapshot": "https://schema.org/PreOrder",
+  "retrieved_on": "2026-12-15"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Метрошток черный МШТм 2,0Т2Ч",
+  "sku": "193314",
+  "category": "Метроштоки",
+  "properties": {
+    "Длина метроштока, м": "2,0",
+    "Материал метроштока": "Алюминий анодированный, чернёный",
+    "Сечение": "Т-образное",
+    "Количество составных частей": "2",
+    "Комплектация": "Метрошток, Комплект крепежа для сборки метроштока, Водонепроницаемый чехол, Паспорт, Свидетельство о государственной поверке, Упаковка"
+  },
+  "source_store": "https://opika-rus.ru/metroshtok/mshtm-2-0t2chernyy/",
+  "source_manufacturer": "https://opika.by/production/metroshtoki",
+  "image_source": "https://opika-rus.ru/upload/iblock/f17/qvb5b7mcovhcf4oabkk3godyt5ctrdum/e6ed993c-aec3-11ee-8152-70106fb006e7_8fc44024-aecb-11ee-8152-70106fb006e7.resize1.jpg",
+  "price_snapshot": {
+    "amount_rub": 8402,
+    "valid_from": "2026-12-15",
+    "valid_until": "2027-06-15"
+  },
+  "availability_snapshot": "https://schema.org/PreOrder",
+  "retrieved_on": "2026-12-15"
+}

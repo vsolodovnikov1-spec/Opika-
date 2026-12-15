@@ -1,0 +1,21 @@
+{
+  "name": "Циркометр Ц125 точное измерение диаметра Ø20-125 мм",
+  "sku": "193154",
+  "category": "Циркометры",
+  "properties": {
+    "Шкала": "диаметр",
+    "Измеряемый диаметр, мм": "20 - 125",
+    "Подходит для длин окружности, мм": "60 - 395",
+    "Комплектация": "Циркометр, Водонепроницаемый чехол, Паспорт, Упаковка"
+  },
+  "source_store": "https://opika-rus.ru/tsirkometr/ts125-diametr/",
+  "source_manufacturer": "https://opika.by/production/tsirkometry",
+  "image_source": "https://opika-rus.ru/upload/iblock/ab9/tu5uxlqgkr5mm7ndqbr2z3m02l8vxo27/2f139188-7dce-11ec-812f-70106fb006e7_2596eea7-912e-11ef-815e-70106fb006e7.resize1.jpg",
+  "price_snapshot": {
+    "amount_rub": 7652,
+    "valid_from": "2026-12-15",
+    "valid_until": "2027-06-15"
+  },
+  "availability_snapshot": "https://schema.org/InStock",
+  "retrieved_on": "2026-12-15"
+}

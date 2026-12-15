@@ -1,0 +1,21 @@
+{
+  "name": "Циркометр Ц2700 точное измерение диаметра и длины окружности Ø20-2700 мм",
+  "sku": "193168",
+  "category": "Циркометры",
+  "properties": {
+    "Шкала": "диаметр и длина",
+    "Измеряемый диаметр, мм": "20 - 2 700",
+    "Подходит для длин окружности, мм": "60 - 8 500",
+    "Комплектация": "Циркометр, Водонепроницаемый чехол, Паспорт, Упаковка"
+  },
+  "source_store": "https://opika-rus.ru/tsirkometr/ts2700-diametra-dliny/",
+  "source_manufacturer": "https://opika.by/production/tsirkometry",
+  "image_source": "https://opika-rus.ru/upload/iblock/9b2/u6e8hwjiuokv16hhtylalyj2t15e6rce/60c4396a-21a6-11f0-8169-70106fb006e7_b3d3f65d-21e0-11f0-8169-70106fb006e7.resize1.jpg",
+  "price_snapshot": {
+    "amount_rub": 45500,
+    "valid_from": "2026-12-15",
+    "valid_until": "2027-06-15"
+  },
+  "availability_snapshot": "https://schema.org/PreOrder",
+  "retrieved_on": "2026-12-15"
+}

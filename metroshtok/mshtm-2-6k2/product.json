@@ -1,0 +1,22 @@
+{
+  "name": "Метрошток МШТм 2,6К2",
+  "sku": "193286",
+  "category": "Метроштоки",
+  "properties": {
+    "Длина метроштока, м": "2,6",
+    "Материал метроштока": "Алюминий анодированный, светлый",
+    "Сечение": "Полукруглое",
+    "Количество составных частей": "2",
+    "Комплектация": "Метрошток, Комплект крепежа для сборки метроштока, Водонепроницаемый чехол, Паспорт, Свидетельство о государственной поверке, Упаковка"
+  },
+  "source_store": "https://opika-rus.ru/metroshtok/mshtm-2-6k2/",
+  "source_manufacturer": "https://opika.by/production/metroshtoki",
+  "image_source": "https://opika-rus.ru/upload/iblock/dc6/nc8dhg08ktrxsaiga0v1fcoa40u8jkv2/e1a4ba22-7cdf-11ec-812f-70106fb006e7_f9072a2a-cc39-11f0-b20f-70106fb006e7.resize1.jpg",
+  "price_snapshot": {
+    "amount_rub": 8102,
+    "valid_from": "2026-12-15",
+    "valid_until": "2027-06-15"
+  },
+  "availability_snapshot": "https://schema.org/PreOrder",
+  "retrieved_on": "2026-12-15"
+}

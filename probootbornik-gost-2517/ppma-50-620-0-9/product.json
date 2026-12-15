@@ -1,0 +1,23 @@
+{
+  "name": "Пробоотборник ППМА 50-620-0,9 |  ГОСТ 2517-2012 |",
+  "sku": "193220",
+  "category": "Пробоотборники",
+  "properties": {
+    "Тип пробоотборника": "С откидной крышкой",
+    "Диаметр, мм": "50",
+    "Высота, мм": "620",
+    "Объем, л": "0,9",
+    "Материал": "Алюминий",
+    "Комплектация": "Пробоотборник, Заземление, Трос 5 метров *(можно увеличить), Паспорт, Упаковка"
+  },
+  "source_store": "https://opika-rus.ru/probootbornik-gost-2517/ppma-50-620-0-9/",
+  "source_manufacturer": "https://opika.by/production/probootborniki",
+  "image_source": "https://opika-rus.ru/upload/iblock/f22/rp2m7lvu0w5oou1keukuylfz3amkd2nc/%D0%9F%D1%80%D0%BE%D0%B1%D0%BE%D0%BE%D1%82%D0%B1%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%20%D0%9F%D0%9F%D0%9C%D0%90%2050-620-0%2C9.jpg",
+  "price_snapshot": {
+    "amount_rub": 7053,
+    "valid_from": "2026-12-15",
+    "valid_until": "2027-06-15"
+  },
+  "availability_snapshot": "https://schema.org/PreOrder",
+  "retrieved_on": "2026-12-15"
+}
