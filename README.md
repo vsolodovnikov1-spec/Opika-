@@ -1,37 +1,15 @@
-# Каталог товаров ОПИКИ
+# Измерительные приборы ОПИКА
 
-**8 групп · 208 товаров с отдельными карточками и фото.** Порядок групп повторяет [главную страницу магазина](https://opika-rus.ru/).
+Каталог моделей: фото и характеристики.
 
-> В списке файлов GitHub на верхнем уровне видны папки групп и служебные файлы. Нажмите на название группы ниже, чтобы открыть все товары внутри.
-
-## Выберите группу
-
-| Фото | Группа | Товаров |
+| Фото | Раздел | Моделей |
 | :---: | --- | ---: |
-| <img src="metroshtok/mshtm-1-0k1/photo.jpg" width="90" alt="Метроштоки МШТм"> | **[Метроштоки МШТм](metroshtok/)** | 54 |
-| <img src="ruletka/rng-r5n3k/photo.jpg" width="90" alt="Рулетки РНГ"> | **[Рулетки РНГ](ruletka/)** | 40 |
-| <img src="probootbornik-gost-2517/ppma-45-450-0-5/photo.jpg" width="90" alt="Пробоотборники ГОСТ 2517-2012"> | **[Пробоотборники ГОСТ 2517-2012](probootbornik-gost-2517/)** | 62 |
-| <img src="tsirkometr/ts125-diametr/photo.jpg" width="90" alt="Циркометры"> | **[Циркометры](tsirkometr/)** | 20 |
-| <img src="mernik/m2r-5-01km-gost-8-400-2013-etalonnyy/photo.jpg" width="90" alt="Мерники эталонные ГОСТ 8.400-2013"> | **[Мерники эталонные ГОСТ 8.400-2013](mernik/)** | 19 |
-| <img src="obraztsovaya-lenta/lenta-obraztsovaya-izmeritelnaya-3-razryada-5-metrov/photo.jpg" width="90" alt="Измерительные ленты 3-го разряда"> | **[Измерительные ленты 3-го разряда](obraztsovaya-lenta/)** | 6 |
-| <img src="nakonechnik-metroshtoka-mshtm/polukruglogo-secheniya/photo.jpg" width="90" alt="Наконечники (пяты) метроштоков"> | **[Наконечники (пяты) метроштоков](nakonechnik-metroshtoka-mshtm/)** | 4 |
-| <img src="lot-ruletki-rng/860-gramm-polnostyu-latunnyy-iso-4512/photo.jpg" width="90" alt="Лоты (грузы) для рулеток РНГ"> | **[Лоты (грузы) для рулеток РНГ](lot-ruletki-rng/)** | 3 |
+| <img src="metroshtok/mshtm-1-0k1/photo.jpg" width="90" alt="Метроштоки МШТм"> | [Метроштоки МШТм](metroshtok/) | 54 |
+| <img src="ruletka/rng-r5n3k/photo.jpg" width="90" alt="Рулетки РНГ"> | [Рулетки РНГ](ruletka/) | 40 |
+| <img src="probootbornik-gost-2517/ppma-45-450-0-5/photo.jpg" width="90" alt="Пробоотборники ГОСТ 2517-2012"> | [Пробоотборники ГОСТ 2517-2012](probootbornik-gost-2517/) | 62 |
+| <img src="tsirkometr/ts125-diametr/photo.jpg" width="90" alt="Циркометры"> | [Циркометры](tsirkometr/) | 20 |
+| <img src="mernik/m2r-5-01km-gost-8-400-2013-etalonnyy/photo.jpg" width="90" alt="Мерники эталонные ГОСТ 8.400-2013"> | [Мерники эталонные ГОСТ 8.400-2013](mernik/) | 19 |
+| <img src="obraztsovaya-lenta/lenta-obraztsovaya-izmeritelnaya-3-razryada-5-metrov/photo.jpg" width="90" alt="Измерительные ленты 3-го разряда"> | [Измерительные ленты 3-го разряда](obraztsovaya-lenta/) | 6 |
+| <img src="nakonechnik-metroshtoka-mshtm/polukruglogo-secheniya/photo.jpg" width="90" alt="Наконечники метроштоков"> | [Наконечники метроштоков](nakonechnik-metroshtoka-mshtm/) | 4 |
+| <img src="lot-ruletki-rng/860-gramm-polnostyu-latunnyy-iso-4512/photo.jpg" width="90" alt="Лоты для рулеток РНГ"> | [Лоты для рулеток РНГ](lot-ruletki-rng/) | 3 |
 
-[Открыть единый список всех 208 товаров](ALL_PRODUCTS.md) · [Скачать индекс CSV](index.csv)
-
-## Как устроена карточка товара
-
-- `README.md` — название, артикул, характеристики и источники.
-- `photo.jpg` или `photo.png` — файл изображения в папке модели.
-- `PHOTO.md` — удобный просмотр фото и ссылка на его источник.
-- `product.json` — те же данные в формате для программ и ИИ.
-
-## Правила для ИИ
-
-Сначала ищите модель в `index.csv` или `ALL_PRODUCTS.md`, затем открывайте ее `product.json`. Используйте только параметры из карточки конкретной модификации и давайте ссылку на нее. Перед ответом о цене, наличии, сроках изготовления и документах сверяйте актуальную страницу магазина.
-
-## Источники и дата
-
-Состав каталога взят с [opika-rus.ru](https://opika-rus.ru/) 15 декабря 2026 года. [Сайт производителя](https://opika.by/) служит дополнительным источником сведений о сериях. Наличие модели в каталоге не означает, что производитель отдельно подтвердил каждую характеристику продавца. Каталог не обновляется автоматически.
-
-Фотографии принадлежат правообладателям и сохранены для справочного каталога.
