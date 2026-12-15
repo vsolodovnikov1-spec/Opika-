@@ -1,14 +1,14 @@
 # Измерительные приборы ОПИКА
 
-Каталог моделей: фото и характеристики.
+208 моделей: фото и характеристики.
 
 | Фото | Раздел | Моделей |
 | :---: | --- | ---: |
-| <img src="Метроштоки/mshtm-1-0k1/photo.jpg" width="90" alt="Метроштоки МШТм"> | [Метроштоки МШТм](Метроштоки/) | 54 |
-| <img src="Рулетки/rng-r5n3k/photo.jpg" width="90" alt="Рулетки РНГ"> | [Рулетки РНГ](Рулетки/) | 40 |
-| <img src="Пробоотборники/ppma-45-450-0-5/photo.jpg" width="90" alt="Пробоотборники ГОСТ 2517-2012"> | [Пробоотборники ГОСТ 2517-2012](Пробоотборники/) | 62 |
-| <img src="Циркометры/ts125-diametr/photo.jpg" width="90" alt="Циркометры"> | [Циркометры](Циркометры/) | 20 |
-| <img src="Мерники/m2r-5-01km-gost-8-400-2013-etalonnyy/photo.jpg" width="90" alt="Мерники эталонные ГОСТ 8.400-2013"> | [Мерники эталонные ГОСТ 8.400-2013](Мерники/) | 19 |
-| <img src="Измерительные-ленты/lenta-obraztsovaya-izmeritelnaya-3-razryada-5-metrov/photo.jpg" width="90" alt="Измерительные ленты 3-го разряда"> | [Измерительные ленты 3-го разряда](Измерительные-ленты/) | 6 |
-| <img src="Наконечники-метроштоков/polukruglogo-secheniya/photo.jpg" width="90" alt="Наконечники метроштоков"> | [Наконечники метроштоков](Наконечники-метроштоков/) | 4 |
-| <img src="Лоты-для-рулеток/860-gramm-polnostyu-latunnyy-iso-4512/photo.jpg" width="90" alt="Лоты для рулеток РНГ"> | [Лоты для рулеток РНГ](Лоты-для-рулеток/) | 3 |
+| <img src="metroshtok/mshtm-1-0k1/photo.jpg" width="90" alt="Метроштоки МШТм"> | [Метроштоки МШТм](metroshtok/) | 54 |
+| <img src="ruletka/rng-r5n3k/photo.jpg" width="90" alt="Рулетки РНГ"> | [Рулетки РНГ](ruletka/) | 40 |
+| <img src="probootbornik-gost-2517/ppma-45-450-0-5/photo.jpg" width="90" alt="Пробоотборники ГОСТ 2517-2012"> | [Пробоотборники ГОСТ 2517-2012](probootbornik-gost-2517/) | 62 |
+| <img src="tsirkometr/ts125-diametr/photo.jpg" width="90" alt="Циркометры"> | [Циркометры](tsirkometr/) | 20 |
+| <img src="mernik/m2r-5-01km-gost-8-400-2013-etalonnyy/photo.jpg" width="90" alt="Мерники эталонные ГОСТ 8.400-2013"> | [Мерники эталонные ГОСТ 8.400-2013](mernik/) | 19 |
+| <img src="obraztsovaya-lenta/lenta-obraztsovaya-izmeritelnaya-3-razryada-5-metrov/photo.jpg" width="90" alt="Измерительные ленты 3-го разряда"> | [Измерительные ленты 3-го разряда](obraztsovaya-lenta/) | 6 |
+| <img src="nakonechnik-metroshtoka-mshtm/polukruglogo-secheniya/photo.jpg" width="90" alt="Наконечники метроштоков"> | [Наконечники метроштоков](nakonechnik-metroshtoka-mshtm/) | 4 |
+| <img src="lot-ruletki-rng/860-gramm-polnostyu-latunnyy-iso-4512/photo.jpg" width="90" alt="Лоты для рулеток РНГ"> | [Лоты для рулеток РНГ](lot-ruletki-rng/) | 3 |
