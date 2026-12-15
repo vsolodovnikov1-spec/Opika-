@@ -20,7 +20,7 @@
 
 ## Фото
 
-![Фото товара](https://opika-rus.ru/upload/iblock/683/atas95n78r9gbrxghe81r3h1dtwr6xtz/ppma-50-370-0-5.jpg)
+![Фото товара](photo.jpg)
 
 Если локального файла фото нет, адрес исходного изображения указан в product.json.
 

@@ -19,7 +19,7 @@
 
 ## Фото
 
-![Фото товара](https://opika-rus.ru/upload/iblock/70c/6jctzs4p60kht9juyd2vpqlgnywhcrdy/9789f91a-aec4-11ee-8152-70106fb006e7_a1449a60-aecb-11ee-8152-70106fb006e7.resize1.jpg)
+![Фото товара](photo.jpg)
 
 Если локального файла фото нет, адрес исходного изображения указан в product.json.
 

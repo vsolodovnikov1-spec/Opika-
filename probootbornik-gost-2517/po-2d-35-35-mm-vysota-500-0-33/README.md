@@ -20,7 +20,7 @@
 
 ## Фото
 
-![Фото товара](https://opika-rus.ru/upload/iblock/133/kn4jdwiqz8qwmyia3o33betxgfgfbtpy/po-2d-35-35-mm-vysota-500-0-33.jpg)
+![Фото товара](photo.jpg)
 
 Если локального файла фото нет, адрес исходного изображения указан в product.json.
 
